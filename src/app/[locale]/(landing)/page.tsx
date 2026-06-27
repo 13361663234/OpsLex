@@ -1,9 +1,6 @@
-import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { redirect } from 'next/navigation';
 
-import { getThemePage } from '@/core/theme';
-import { DynamicPage } from '@/shared/types/blocks/landing';
-
-export const revalidate = 3600;
+import { getOpsLexHomePath } from '@/features/opslex/domain/routing';
 
 export default async function LandingPage({
   params,
@@ -11,15 +8,5 @@ export default async function LandingPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
-  setRequestLocale(locale);
-
-  const t = await getTranslations('pages.index');
-
-  // get page data
-  const page: DynamicPage = t.raw('page');
-
-  // load page component
-  const Page = await getThemePage('dynamic-page');
-
-  return <Page locale={locale} page={page} />;
+  redirect(getOpsLexHomePath(locale));
 }

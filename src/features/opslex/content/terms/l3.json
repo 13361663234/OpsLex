@@ -1,0 +1,7 @@
+[
+  ["alert","告警","故障响应"],["incident","事故","故障响应"],["outage","服务中断","故障响应"],["failure","故障","故障响应"],["error","错误","故障响应"],["exception","异常","故障响应"],["warning","警告","故障响应"],["symptom","故障症状","诊断"],["diagnosis","诊断","诊断"],["troubleshooting","故障排查","诊断"],
+  ["root cause","根本原因","诊断"],["root cause analysis","根因分析","诊断"],["reproduction","问题复现","诊断"],["workaround","临时规避方案","恢复"],["remediation","修复措施","恢复"],["mitigation","缓解措施","恢复"],["recovery","服务恢复","恢复"],["failover","故障转移","可靠性"],["fallback","降级方案","可靠性"],["redundancy","冗余","可靠性"],
+  ["high availability","高可用","可靠性"],["single point of failure","单点故障","可靠性"],["degradation","性能劣化","性能"],["bottleneck","性能瓶颈","性能"],["resource exhaustion","资源耗尽","性能"],["memory leak","内存泄漏","性能"],["CPU saturation","CPU 饱和","性能"],["disk pressure","磁盘压力","性能"],["packet loss","丢包","网络故障"],["connection refused","连接被拒绝","网络故障"],
+  ["connection reset","连接重置","网络故障"],["name resolution","名称解析","网络故障"],["deadlock","死锁","并发"],["race condition","竞态条件","并发"],["data corruption","数据损坏","数据"],["data loss","数据丢失","数据"],["log correlation","日志关联","可观测性"],["distributed tracing","分布式追踪","可观测性"],["trace ID","追踪标识符","可观测性"],["error rate","错误率","可观测性"],
+  ["availability","可用性","可靠性"],["mean time to recovery","平均恢复时间","可靠性"],["MTTR","平均恢复时间缩写","可靠性"],["escalation","升级处理","故障响应"],["on-call","值班","故障响应"],["runbook","运行手册","故障响应"],["playbook","处置流程手册","故障响应"],["postmortem","事故复盘","故障响应"],["blameless","无责文化","故障响应"],["service restoration","服务恢复完成","恢复"]
+]

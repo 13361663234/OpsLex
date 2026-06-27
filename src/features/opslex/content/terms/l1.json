@@ -1,0 +1,7 @@
+[
+  ["host","主机","系统基础"],["server","服务器","系统基础"],["client","客户端","系统基础"],["system","系统","系统基础"],["operating system","操作系统","系统基础"],["kernel","内核","系统基础"],["shell","命令解释器","命令行"],["terminal","终端","命令行"],["command","命令","命令行"],["argument","参数值","命令行"],
+  ["option","命令选项","命令行"],["file","文件","文件系统"],["directory","目录","文件系统"],["path","路径","文件系统"],["root directory","根目录","文件系统"],["home directory","用户主目录","文件系统"],["working directory","工作目录","文件系统"],["permission","权限","权限管理"],["owner","所有者","权限管理"],["group","用户组","权限管理"],
+  ["user account","用户账户","权限管理"],["root user","超级用户","权限管理"],["read permission","读取权限","权限管理"],["write permission","写入权限","权限管理"],["execute permission","执行权限","权限管理"],["process","进程","进程管理"],["PID","进程标识符","进程管理"],["thread","线程","进程管理"],["service","系统服务","服务管理"],["daemon","守护进程","服务管理"],
+  ["package","软件包","软件管理"],["repository","软件仓库","软件管理"],["install","安装","软件管理"],["update","更新","软件管理"],["disk","磁盘","存储"],["partition","分区","存储"],["filesystem","文件系统","存储"],["mount","挂载","存储"],["memory","内存","资源"],["CPU","中央处理器","资源"],
+  ["system load","系统负载","资源"],["environment variable","环境变量","命令行"],["standard input","标准输入","命令行"],["standard output","标准输出","命令行"],["pipe","管道","命令行"],["redirection","重定向","命令行"],["hostname","主机名","网络基础"],["IP address","IP 地址","网络基础"],["port","端口","网络基础"],["localhost","本地主机","网络基础"]
+]
